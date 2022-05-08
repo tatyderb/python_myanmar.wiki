@@ -2,6 +2,7 @@
 
 * [Немного примеров match/case в Python 3.10](https://habr.com/ru/post/585216/)
 * https://github.com/alexmojaki/futurecoder - проект с интерактивным GUI движком питона и уроками (!!!)
+* [Видео по Tkinter на русском](https://www.youtube.com/playlist?list=PLQAt0m1f9OHsd6U5okp1XLoYyQR0oBjMM) - кроме описания виджетов, написан пошагово калькулятор и сапер.
 
 # Внешние ресурсы
 

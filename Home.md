@@ -4,6 +4,8 @@
 * https://github.com/alexmojaki/futurecoder - проект с интерактивным GUI движком питона и уроками (!!!)
 * [Видео по Tkinter на русском](https://www.youtube.com/playlist?list=PLQAt0m1f9OHsd6U5okp1XLoYyQR0oBjMM) - кроме описания виджетов, написан пошагово калькулятор и сапер.
 
+* [https://metanit.com/python/tutorial/](https://metanit.com/python/tutorial/) - ООП, pattern matching, tkinter etc на русском.
+
 # Внешние ресурсы
 
 * Blockly, 6 задач [https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru](https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru)

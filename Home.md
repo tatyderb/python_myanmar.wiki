@@ -9,3 +9,7 @@
 # Внешние ресурсы
 
 * Blockly, 6 задач [https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru](https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru)
+
+# Интересные статьи, которые стоит рекомендовать
+
+* https://habr.com/ru/post/319164/ - про коллекции

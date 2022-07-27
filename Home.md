@@ -9,6 +9,7 @@
 # Внешние ресурсы
 
 * Blockly, 6 задач [https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru](https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru)
+* `black -S -l 79 .` -- автоматическое форматирование кода
 
 # Интересные статьи, которые стоит рекомендовать
 

@@ -6,6 +6,8 @@
 
 * [https://metanit.com/python/tutorial/](https://metanit.com/python/tutorial/) - ООП, pattern matching, tkinter etc на русском.
 
+* [f-string](https://zetcode.com/python/fstring/) - хорошая организация, новые фичи типа =
+
 # Внешние ресурсы
 
 * Blockly, 6 задач [https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru](https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru)

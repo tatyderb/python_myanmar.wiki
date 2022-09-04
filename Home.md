@@ -7,6 +7,7 @@
 * [https://metanit.com/python/tutorial/](https://metanit.com/python/tutorial/) - ООП, pattern matching, tkinter etc на русском.
 
 * [f-string](https://zetcode.com/python/fstring/) - хорошая организация, новые фичи типа =
+* [https://habr.com/ru/company/breakpoint/blog/686104/](https://habr.com/ru/company/breakpoint/blog/686104/) - статья на хабре, у человека знатно подгорело от примеров кода в обучающих статьях. **Груг против сложности.** Я пролинтил все посты на Хабре про Python, и вот что я нашёл. Много ссылок на интересные ресурсы. flake-8 и т.п.
 
 # Внешние ресурсы
 

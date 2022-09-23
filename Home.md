@@ -8,6 +8,8 @@
 
 * [f-string](https://zetcode.com/python/fstring/) - хорошая организация, новые фичи типа =
 
+* [OOP с нуля за 3 урока](https://www.youtube.com/playlist?list=PLNi5HdK6QEmX9fxp3_IBFx1O5tiTmKlYm) youtube
+
 # Внешние ресурсы
 
 * Blockly, 6 задач [https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru](https://www.google.ru/logos/2017/logo17/logo17.html?hl=ru)

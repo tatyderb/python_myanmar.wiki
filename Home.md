@@ -46,3 +46,15 @@
 * [БД](http://cs.mipt.ru/advanced_python/lessons/lab19.html)
 * [sqlite3](http://cs.mipt.ru/advanced_python/lessons/lab20.html)
 
+## Базовый питон
+
+*[Графики](http://cs.mipt.ru/python/lessons/lab1.html), [лекция](https://youtu.be/us7y0UhTq0s)
+*[черепаха - циклы и функции](http://cs.mipt.ru/python/lessons/lab2.html), [лекция](https://youtu.be/4NvtHHWoWXE)
+*[черепаха - ветвление, функции, декомпозиция](http://cs.mipt.ru/python/lessons/lab3.html), [лекция](https://youtu.be/hSmvFRMm_9Q)
+*[Картинки на выставку-1](http://cs.mipt.ru/python/lessons/lab4.html) - github, создание картин, [лекция](https://youtu.be/JudiqSMKB34)
+*[Картинки на выставку-2](http://cs.mipt.ru/python/lessons/lab5.html) - рефакторинг, [лекция](https://youtu.be/wjCEEax2ZBk)
+*[Поймай шарик 1](http://cs.mipt.ru/python/lessons/lab6.html) - обработка событий в pygame, [лекция](https://youtu.be/7uEB7QXsrFk)
+*[Поймай шарик 2](http://cs.mipt.ru/python/lessons/lab7.html) рефакторинг, [лекция]()
+*[ООП, Пушка 1](http://cs.mipt.ru/python/lessons/lab8.html), [лекция]()
+*[ООП Пушка 2](http://cs.mipt.ru/python/lessons/lab9.html), [лекция]()
+*[Солнечная система](http://cs.mipt.ru/python/lessons/lab10.html), [лекция]()
